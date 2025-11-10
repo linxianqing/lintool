@@ -1,0 +1,30 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="lintool"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[autoload]
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gdUnit4/plugin.cfg", "res://addons/lintool/plugin.cfg")
+
+[godot_hub]
+
+godot_hub/create_time="2025-11-09 20:15:22.428064"
+godot_hub/engine/version="4.4-stable"
+godot_hub/open_time="2025-11-09 20:15:22.428064"
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
