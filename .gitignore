@@ -21,3 +21,6 @@ mono_crash.*.json
 
 # Test reports
 reports/
+
+# Godot UID files
+*.gd.uid
