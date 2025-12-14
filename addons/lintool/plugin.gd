@@ -8,19 +8,18 @@ var _base_dir: String
 
 # 核心工具类自动加载列表
 const AUTOLOADS = {
-	"LintoolString": "core/string_util.gd",
-	"LintoolArray": "core/array_util.gd",
-	"LintoolMath": "core/math_util.gd",
-	"LintoolFile": "core/file_util.gd",
-	"LintoolRandom": "core/random_util.gd",
-	"LintoolTime": "core/time_util.gd",
-	"LintoolNode": "godot/node_util.gd",
-	"LintoolScene": "godot/scene_util.gd",
-	"LintoolResource": "godot/resource_util.gd",
-	"LintoolSignal": "godot/signal_util.gd",
-	"LintoolInput": "godot/input_util.gd",
-	"LintoolTween": "godot/tween_util.gd",
-}
+	"StringUtil": "core/string_util.gd",
+	"ArrayUtil": "core/array_util.gd",
+	"MathUtil": "core/math_util.gd",
+	"FileUtil": "core/file_util.gd",
+	"RandomUtil": "core/random_util.gd",
+	"TimeUtil": "core/time_util.gd",
+	"NodeUtil": "godot/node_util.gd",
+	"SceneUtil": "godot/scene_util.gd",
+	"ResourceUtil": "godot/resource_util.gd",
+	"SignalUtil": "godot/signal_util.gd",
+	"InputUtil": "godot/input_util.gd",
+	"TweenUtil": "godot/tween_util.gd",}
 
 func _enter_tree():
 	# 基于自身脚本路径解析资源目录，避免硬编码 res:// 前缀拼接错误

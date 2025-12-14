@@ -13,8 +13,6 @@ config_version=5
 config/name="lintool"
 config/features=PackedStringArray("4.4", "Forward Plus")
 
-[autoload]
-
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/gdUnit4/plugin.cfg", "res://addons/lintool/plugin.cfg")
